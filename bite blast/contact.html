@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — BITE BLAST</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">BITE <span>BLAST</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="cart-btn" id="cartToggle">🛒 <span class="cart-count">0</span></button>
+    <a href="menu.html" class="nav-cta">Order Now</a>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>GET IN <span>TOUCH</span></h1>
+  <p>— we'd love to hear from you —</p>
+</div>
+
+<section style="background:#0d0d0d;">
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <h3>LET'S TALK FOOD</h3>
+      <p>Got a question, feedback or want to plan a party? Drop us a message and we'll get back to you within 24 hours.</p>
+      <div class="info-item"><div class="ic">📍</div><div><b>Location</b><span>123 Foodie Lane, New Delhi</span></div></div>
+      <div class="info-item"><div class="ic">📞</div><div><b>Phone</b><span>+91 98765 43210</span></div></div>
+      <div class="info-item"><div class="ic">✉️</div><div><b>Email</b><span>hello@biteblast.cafe</span></div></div>
+      <div class="info-item"><div class="ic">⏰</div><div><b>Hours</b><span>11 AM – 11 PM (All Days)</span></div></div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <h3>SEND A MESSAGE</h3>
+      <div class="form-group"><label>Your Name</label><input type="text" placeholder="John Doe" required></div>
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="you@email.com" required></div>
+      <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+      <div class="form-group"><label>Message</label><textarea placeholder="Tell us what's on your mind..." required></textarea></div>
+      <button type="submit" class="btn-primary">Send Message →</button>
+      <div class="form-msg" id="formMsg">✅ Thanks! Your message has been sent. We'll get back soon.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">BITE BLAST</div>
+  <p>BIG BITES. BIGGER CRAVINGS.</p>
+  <div class="socials">
+    <a href="https://instagram.com/biteblast.cafe" target="_blank">Instagram</a>
+    <a href="https://facebook.com" target="_blank">Facebook</a>
+    <a href="https://wa.me/919876543210" target="_blank">WhatsApp</a>
+  </div>
+  <p style="margin-top:22px;">© 2025 Bite Blast Cafe. All rights reserved.</p>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>YOUR CART</h3>
+    <button class="close-cart" id="closeCart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    <button class="btn-primary" id="checkoutBtn">Order on WhatsApp →</button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>

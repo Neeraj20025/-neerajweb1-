@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#a45d35" />
+  <meta name="description" content="Mitti & Chai — thoughtfully blended Indian chai, made for everyday moments." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mitti & Chai — A little cup of comfort" />
+  <meta property="og:description" content="A familiar warmth, a beautiful aroma and a cup that feels just like home." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Mitti & Chai — A little cup of comfort</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="page-wrap">
+    <main id="main-content">
+      <!-- HERO -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-slides" aria-hidden="true">
+          <img class="hero-image is-active" data-hero-slide="0" src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=1600&q=82" data-fallback="assets/hero-fallback.svg" alt="" width="1600" height="1000" fetchpriority="high" decoding="async" />
+          <img class="hero-image" data-hero-slide="1" src="https://images.unsplash.com/photo-1762708156343-26472227daeb?auto=format&fit=crop&w=1600&q=82" data-fallback="assets/hero-fallback.svg" alt="" width="1600" height="1000" loading="lazy" decoding="async" />
+          <img class="hero-image" data-hero-slide="2" src="https://images.unsplash.com/photo-1644057703169-755be849071c?auto=format&fit=crop&w=1600&q=82" data-fallback="assets/hero-fallback.svg" alt="" width="1600" height="1000" loading="lazy" decoding="async" />
+          <img class="hero-image" data-hero-slide="3" src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1600&q=82" data-fallback="assets/hero-fallback.svg" alt="" width="1600" height="1000" loading="lazy" decoding="async" />
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <header class="header">
+          <a class="logo" href="index.html" aria-label="Mitti and Chai home">
+            <span class="logo-mark" aria-hidden="true">मिट्टी</span>
+            <span class="logo-name">MITTI <i>&amp;</i> CHAI<small>THE INDIAN CHAI ROOM</small></span>
+          </a>
+          <nav class="nav" id="primary-nav" aria-label="Main navigation">
+            <a href="about.html" data-nav-page="about">Our story</a>
+            <a href="shop.html" data-nav-page="shop">Chai blends</a>
+            <a href="about.html#difference">Why us</a>
+            <a href="index.html#reviews">Reviews</a>
+          </nav>
+          <div class="header-actions">
+            <a class="header-cta" href="shop.html">SHOP CHAI <span aria-hidden="true">↗</span></a>
+            <button class="bag-toggle" id="bag-toggle" type="button" aria-label="Open chai bag, 0 items" aria-controls="cart-drawer" aria-haspopup="dialog" aria-expanded="false">
+              BAG <span class="bag-count" id="bag-count">0</span>
+            </button>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">
+              <span></span><span></span>
+            </button>
+          </div>
+        </header>
+        <div class="hero-content">
+          <p class="eyebrow light">A LITTLE PAUSE. A LOT OF COMFORT.</p>
+          <h1 id="hero-title">Chai <em>o’clock.</em></h1>
+          <p class="hero-description">A familiar warmth, a beautiful aroma<br class="desktop-only" /> and a cup that feels just like home.</p>
+          <a class="gold-button" href="#blends">EXPLORE OUR CHAI <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-side-note" aria-hidden="true">sukoon in every sip</div>
+        <div class="hero-bottom" aria-hidden="true"><span>EST. WITH LOVE IN INDIA</span><span class="hero-line"></span><span>01 — THE CHAI RITUAL</span></div>
+        <div class="hero-slider-controls" role="group" aria-label="Hero image slideshow controls">
+          <button class="hero-slider-arrow" type="button" data-hero-prev aria-label="Previous hero image">‹</button>
+          <div class="hero-slider-dots" role="group" aria-label="Choose a hero image">
+            <button class="hero-slider-dot is-active" type="button" data-hero-goto="0" aria-label="Show hero image 1" aria-pressed="true"></button>
+            <button class="hero-slider-dot" type="button" data-hero-goto="1" aria-label="Show hero image 2" aria-pressed="false"></button>
+            <button class="hero-slider-dot" type="button" data-hero-goto="2" aria-label="Show hero image 3" aria-pressed="false"></button>
+            <button class="hero-slider-dot" type="button" data-hero-goto="3" aria-label="Show hero image 4" aria-pressed="false"></button>
+          </div>
+          <button class="hero-slider-arrow" type="button" data-hero-next aria-label="Next hero image">›</button>
+          <button class="hero-slider-pause" type="button" data-hero-toggle aria-label="Pause slideshow">Ⅱ</button>
+        </div>
+        <span class="sr-only" id="hero-slide-status" aria-live="off">Hero image 1 of 4</span>
+      </section>
+
+      <!-- INTRO / STORY -->
+      <section class="story paper-section" id="story" aria-labelledby="story-title">
+        <div class="story-text">
+          <p class="eyebrow">A CUP FULL OF STORIES</p>
+          <h2 id="story-title">Discover the<br />best <em>chai.</em></h2>
+          <p>From the first morning sip to that one last cup with your favourite people, chai has a way of making every moment feel warmer. We bring you handpicked tea leaves, honest ingredients and blends rooted in the Indian way of life.</p>
+          <a class="text-button" href="about.html">KNOW OUR STORY <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="story-photo-wrap">
+          <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?auto=format&fit=crop&w=950&q=88" data-fallback="assets/story-fallback.svg" alt="Indian tea served with warm spices" width="950" height="700" loading="lazy" decoding="async" />
+          <span class="photo-stamp" aria-hidden="true">BREWED WITH<br /><b>LOVE &amp; SOUL</b></span>
+        </div>
+        <div class="branch branch-story" aria-hidden="true">❧</div>
+      </section>
+
+      <!-- FOUR CHAI BLENDS -->
+      <section class="blends paper-section" id="blends" aria-labelledby="blends-title">
+        <div class="section-heading">
+          <p class="eyebrow">A BLEND FOR EVERY MOOD</p>
+          <h2 id="blends-title">Enjoy a new blend<br />of <em>chai style.</em></h2>
+          <p>Little moments deserve a lovely cup.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-photo"><img src="https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?auto=format&fit=crop&w=700&q=85" data-fallback="assets/masala-fallback.svg" alt="A freshly brewed cup of classic masala chai" width="700" height="700" loading="lazy" decoding="async" /><span class="product-tag">BESTSELLER</span></div>
+            <div class="product-info"><h3><a href="product.html?product=masala">Classic Masala</a></h3><p class="product-note">Bold · Spiced · Familiar</p><p class="price">₹349 <span>/ 100g</span></p><button class="mini-button add-button" type="button" data-product-id="masala" aria-label="Add Classic Masala to bag">ADD TO BAG <b aria-hidden="true">+</b></button></div>
+          </article>
+          <article class="product-card">
+            <div class="product-photo"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=85" data-fallback="assets/kahwa-fallback.svg" alt="A golden cup of Kashmiri kahwa" width="700" height="700" loading="lazy" decoding="async" /></div>
+            <div class="product-info"><h3><a href="product.html?product=kahwa">Kashmiri Kahwa</a></h3><p class="product-note">Floral · Delicate · Warm</p><p class="price">₹429 <span>/ 100g</span></p><button class="mini-button add-button" type="button" data-product-id="kahwa" aria-label="Add Kashmiri Kahwa to bag">ADD TO BAG <b aria-hidden="true">+</b></button></div>
+          </article>
+          <article class="product-card">
+            <div class="product-photo"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=85" data-fallback="assets/elaichi-fallback.svg" alt="A cup of fragrant elaichi chai" width="700" height="700" loading="lazy" decoding="async" /></div>
+            <div class="product-info"><h3><a href="product.html?product=elaichi">Elaichi Chai</a></h3><p class="product-note">Sweet · Fragrant · Soft</p><p class="price">₹379 <span>/ 100g</span></p><button class="mini-button add-button" type="button" data-product-id="elaichi" aria-label="Add Elaichi Chai to bag">ADD TO BAG <b aria-hidden="true">+</b></button></div>
+          </article>
+          <article class="product-card">
+            <div class="product-photo"><img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=700&q=85" data-fallback="assets/tulsi-fallback.svg" alt="A soothing cup of tulsi herbal tea" width="700" height="700" loading="lazy" decoding="async" /></div>
+            <div class="product-info"><h3><a href="product.html?product=tulsi">Tulsi Herbal</a></h3><p class="product-note">Earthy · Fresh · Gentle</p><p class="price">₹399 <span>/ 100g</span></p><button class="mini-button add-button" type="button" data-product-id="tulsi" aria-label="Add Tulsi Herbal to bag">ADD TO BAG <b aria-hidden="true">+</b></button></div>
+          </article>
+        </div>
+        <a class="text-button centered" href="shop.html">DISCOVER OUR CHAI RITUAL <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <!-- WHY US -->
+      <section class="difference paper-section" id="difference" aria-labelledby="difference-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">THE MITTI PROMISE</p>
+          <h2 id="difference-title">Why are we <em>different?</em></h2>
+          <p>Because a good cup starts long before the kettle whistles.</p>
+        </div>
+        <div class="promise-grid">
+          <article class="promise-card"><span class="promise-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39V12M24 24C12 25 9 18 10 10c8 0 14 4 14 14ZM24 30c12 0 16-7 15-15-8 0-15 5-15 15Z"/></svg></span><h3>Handpicked leaves</h3><p>Carefully selected for a richer, fuller cup.</p></article>
+          <article class="promise-card"><span class="promise-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7c-5 7-11 13-11 21a11 11 0 0 0 22 0c0-8-6-14-11-21Z"/><path d="M18 29c1 4 4 6 8 6"/></svg></span><h3>Real ingredients</h3><p>Whole spices and familiar flavours, always.</p></article>
+          <article class="promise-card"><span class="promise-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 27h28l-3 12H13l-3-12ZM14 26c0-7 5-12 10-12s10 5 10 12M24 14V8M19 8h10M38 17c4-4 4-8 1-10"/></svg></span><h3>Small-batch blends</h3><p>Blended in little batches to hold the aroma.</p></article>
+          <article class="promise-card"><span class="promise-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39S7 29 7 17c0-9 12-12 17-3 5-9 17-6 17 3 0 12-17 22-17 22Z"/></svg></span><h3>Made to share</h3><p>Because chai tastes better with your people.</p></article>
+        </div>
+        <div class="promise-foot"><span>Good tea. Honest ingredients. Everyday comfort.</span><a class="text-button" href="about.html">GET TO KNOW US <span aria-hidden="true">↗</span></a></div>
+        <div class="branch branch-difference" aria-hidden="true">❧</div>
+      </section>
+
+      <!-- PROMO BANNER -->
+      <section class="offer" id="offer" aria-labelledby="offer-title">
+        <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=1600&q=88" data-fallback="assets/offer-fallback.svg" alt="A cosy tea-time moment" width="1600" height="700" loading="lazy" decoding="async" />
+        <div class="offer-overlay" aria-hidden="true"></div>
+        <div class="offer-copy"><p class="eyebrow light">A LITTLE SOMETHING FOR YOU</p><h2 id="offer-title">Make room for an<br /><em>amazing morning.</em></h2><p>Make your everyday chai ritual a little more special with four handpicked blends, made for slow mornings and long conversations.</p><a class="gold-button" href="shop.html">EXPLORE THE BLENDS <span aria-hidden="true">↗</span></a></div>
+        <div class="offer-roundel" aria-hidden="true">THE CHAI<br /><b>RITUAL</b><span>✳</span></div>
+      </section>
+
+      <!-- TESTIMONIAL -->
+      <section class="reviews paper-section" id="reviews" aria-labelledby="reviews-title">
+        <div class="branch branch-review" aria-hidden="true">❧</div>
+        <div class="section-heading compact"><p class="eyebrow">KIND WORDS, WARM CUPS</p><h2 id="reviews-title">What our chai lovers <em>say.</em></h2><p>Little moments, shared over a cup of Mitti.</p></div>
+        <div class="review-box" aria-live="polite" aria-atomic="true">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <p class="review-copy" id="review-copy">The masala chai tastes just like home. The aroma is beautiful, the spices are balanced and it has become my favourite part of the morning.</p>
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <div class="review-person"><img id="review-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" data-fallback="assets/avatar-fallback.svg" alt="Illustrative customer portrait" width="80" height="80" loading="lazy" decoding="async" /><div><strong id="review-name">Aarushi Mehta</strong><small>HAPPY CHAI LOVER</small></div></div>
+          <div class="review-controls"><button type="button" id="review-prev" aria-label="Previous review">‹</button><span id="review-count">01 / 03</span><button type="button" id="review-next" aria-label="Next review">›</button></div>
+        </div>
+        <p class="sample-note">Sample testimonials for layout preview — replace with verified customer feedback before launch.</p>
+      </section>
+
+      <!-- NEWSLETTER + FOOTER -->
+      <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="newsletter-decoration left" aria-hidden="true">❧</div><div class="newsletter-decoration right" aria-hidden="true">❧</div>
+        <p class="eyebrow light">A LITTLE NOTE FROM US</p>
+        <h2 id="newsletter-title">Subscribe to get the <em>latest news.</em></h2>
+        <p>New blends, chai stories and little things to look forward to.</p>
+        <form class="subscribe-form" id="subscribe-form" novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" name="email" type="email" aria-describedby="form-note" placeholder="Enter your email address" autocomplete="email" required />
+          <button type="submit">SUBSCRIBE <span aria-hidden="true">↗</span></button>
+        </form>
+        <small id="form-note" role="status" aria-live="polite">NO SPAM. JUST GOOD CHAI THINGS.</small>
+      </section>
+      <footer class="footer" id="contact">
+        <div class="footer-main">
+          <div class="footer-about"><span class="footer-mark" aria-hidden="true">मिट्टी</span><strong>MITTI <i>&amp;</i> CHAI</strong><p>A little cup of comfort.<br />Rooted in the Indian way of life.</p></div>
+          <div class="footer-links"><h3>QUICK LINKS</h3><a href="about.html">Our story</a><a href="shop.html">Shop chai</a><a href="about.html#difference">Our promise</a><a href="faq.html">FAQs</a></div>
+          <div class="footer-links"><h3>HELP &amp; SUPPORT</h3><a href="faq.html#shipping">Shipping &amp; delivery</a><a href="faq.html#returns">Returns</a><a href="contact.html">Contact us</a></div>
+          <div class="footer-links"><h3>FIND US</h3><span>Instagram profile coming soon</span><span>Pinterest profile coming soon</span><a href="mailto:hello@mittiandchai.in">hello@mittiandchai.in</a></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="current-year">2026</span> MITTI &amp; CHAI. ALL RIGHTS RESERVED.</span><span>MADE WITH WARMTH IN INDIA</span></div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Accessible shopping bag drawer -->
+  <button class="cart-backdrop" id="cart-backdrop" type="button" tabindex="-1" aria-label="Close shopping bag" aria-hidden="true"></button>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" tabindex="-1" inert>
+    <div class="cart-header"><div><p class="eyebrow">A LITTLE MORE COMFORT</p><h2 id="cart-title">Your chai bag</h2></div><button class="cart-close" id="cart-close" type="button" aria-label="Close shopping bag">×</button></div>
+    <p class="cart-caption">Your favourite blends, gathered in one place.</p>
+    <div class="cart-items" id="cart-items"><p class="cart-empty">Your bag is waiting for its first cup.</p></div>
+    <div class="cart-summary"><div class="cart-subtotal"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><p>Shipping and final details can be confirmed when you place your order.</p><button class="checkout-button" id="checkout-button" type="button" disabled>ORDER BY EMAIL <span aria-hidden="true">↗</span></button><small>Demo storefront: orders are prepared as an email draft. No online payment is collected.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

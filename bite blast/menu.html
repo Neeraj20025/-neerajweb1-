@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — BITE BLAST</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">BITE <span>BLAST</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html" class="active">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="cart-btn" id="cartToggle">🛒 <span class="cart-count">0</span></button>
+    <a href="contact.html" class="nav-cta">Order Now</a>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1>OUR <span>MENU</span></h1>
+  <p>— crafted with love, served with a blast —</p>
+</div>
+
+<section style="background:#0A0A0A;">
+  <div class="menu-grid">
+
+    <!-- BURGERS -->
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop" alt="Classic Burger"></div>
+      <div class="menu-info">
+        <h3>CLASSIC BURGER</h3><p>Juicy patty, fresh veggies.</p>
+        <div class="menu-bottom">
+          <div class="price">₹99</div>
+          <button class="add-cart" onclick="addToCart('Classic Burger', 99, 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop" alt="Double Cheese Burger"></div>
+      <div class="menu-info">
+        <h3>DOUBLE CHEESE BURGER</h3><p>Double patty, double cheese.</p>
+        <div class="menu-bottom">
+          <div class="price">₹179</div>
+          <button class="add-cart" onclick="addToCart('Double Cheese Burger', 179, 'https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PIZZAS -->
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format&fit=crop" alt="Margherita Pizza"></div>
+      <div class="menu-info">
+        <h3>MARGHERITA PIZZA</h3><p>Classic cheese & basil.</p>
+        <div class="menu-bottom">
+          <div class="price">₹149</div>
+          <button class="add-cart" onclick="addToCart('Margherita Pizza', 149, 'https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=800&auto=format&fit=crop" alt="Pepperoni Pizza"></div>
+      <div class="menu-info">
+        <h3>PEPPERONI PIZZA</h3><p>Loaded with spicy pepperoni.</p>
+        <div class="menu-bottom">
+          <div class="price">₹249</div>
+          <button class="add-cart" onclick="addToCart('Pepperoni Pizza', 249, 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FRIES -->
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=800&auto=format&fit=crop" alt="French Fries"></div>
+      <div class="menu-info">
+        <h3>FRENCH FRIES</h3><p>Golden & crispy.</p>
+        <div class="menu-bottom">
+          <div class="price">₹79</div>
+          <button class="add-cart" onclick="addToCart('French Fries', 79, 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?q=80&w=800&auto=format&fit=crop" alt="Loaded Fries"></div>
+      <div class="menu-info">
+        <h3>LOADED CHEESE FRIES</h3><p>Cheese, jalapeños & more.</p>
+        <div class="menu-bottom">
+          <div class="price">₹129</div>
+          <button class="add-cart" onclick="addToCart('Loaded Cheese Fries', 129, 'https://images.unsplash.com/photo-1561758033-d89a9ad46330?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEVERAGES -->
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1553787499-6f9133860278?q=80&w=800&auto=format&fit=crop" alt="Chocolate Shake"></div>
+      <div class="menu-info">
+        <h3>CHOCOLATE SHAKE</h3><p>Thick & creamy.</p>
+        <div class="menu-bottom">
+          <div class="price">₹119</div>
+          <button class="add-cart" onclick="addToCart('Chocolate Shake', 119, 'https://images.unsplash.com/photo-1553787499-6f9133860278?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?q=80&w=800&auto=format&fit=crop" alt="Cold Coffee"></div>
+      <div class="menu-info">
+        <h3>COLD COFFEE</h3><p>Chilled & refreshing.</p>
+        <div class="menu-bottom">
+          <div class="price">₹89</div>
+          <button class="add-cart" onclick="addToCart('Cold Coffee', 89, 'https://images.unsplash.com/photo-1544145945-f90425340c7e?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800&auto=format&fit=crop" alt="Chocolate Brownie"></div>
+      <div class="menu-info">
+        <h3>CHOCOLATE BROWNIE</h3><p>Warm & gooey.</p>
+        <div class="menu-bottom">
+          <div class="price">₹99</div>
+          <button class="add-cart" onclick="addToCart('Chocolate Brownie', 99, 'https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="img-wrap"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=800&auto=format&fit=crop" alt="Ice Cream Sundae"></div>
+      <div class="menu-info">
+        <h3>ICE CREAM SUNDAE</h3><p>Loaded with toppings.</p>
+        <div class="menu-bottom">
+          <div class="price">₹129</div>
+          <button class="add-cart" onclick="addToCart('Ice Cream Sundae', 129, 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=400&auto=format&fit=crop')">+ Add</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">BITE BLAST</div>
+  <p>BIG BITES. BIGGER CRAVINGS.</p>
+  <div class="socials">
+    <a href="https://instagram.com/biteblast.cafe" target="_blank">Instagram</a>
+    <a href="https://facebook.com" target="_blank">Facebook</a>
+    <a href="https://wa.me/919876543210" target="_blank">WhatsApp</a>
+  </div>
+  <p style="margin-top:22px;">© 2025 Bite Blast Cafe. All rights reserved.</p>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>YOUR CART</h3>
+    <button class="close-cart" id="closeCart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    <button class="btn-primary" id="checkoutBtn">Order on WhatsApp →</button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
